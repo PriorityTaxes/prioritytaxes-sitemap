@@ -1,60 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- 
+  📌 NOTA IMPORTANTE PARA FUTURAS ACTUALIZACIONES
+  1. Para agregar un nuevo artículo, copia un bloque <url>...</url>.
+  2. Cambia el <loc> con la URL exacta del artículo.
+  3. Actualiza <lastmod> con la fecha de publicación en formato YYYY-MM-DD.
+  4. Guarda de nuevo como sitemap.xml y súbelo a tu repositorio en GitHub.
+  -->
+
   <!-- Main Pages -->
-  <url><loc>https://www.prioritytaxes.us/</loc></url>
-  <url><loc>https://www.prioritytaxes.us/about</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services</loc></url>
-  <url><loc>https://www.prioritytaxes.us/testimonials</loc></url>
-  <url><loc>https://www.prioritytaxes.us/contact</loc></url>
-  <url><loc>https://www.prioritytaxes.us/faqs</loc></url>
-  <url><loc>https://www.prioritytaxes.us/book-appointment</loc></url>
-  <url><loc>https://www.prioritytaxes.us/legal-notice</loc></url>
-  <url><loc>https://www.prioritytaxes.us/privacy-policy</loc></url>
-  <url><loc>https://www.prioritytaxes.us/terms-conditions</loc></url>
+  <url><loc>https://www.prioritytaxes.us/</loc><lastmod>2025-07-01</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/about</loc><lastmod>2025-07-01</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services</loc><lastmod>2025-07-01</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/testimonials</loc><lastmod>2025-07-01</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/contact</loc><lastmod>2025-07-01</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/faqs</loc><lastmod>2025-07-01</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/book-an-appointment</loc><lastmod>2025-07-01</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/legal-notice</loc><lastmod>2025-07-01</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/privacy-policy</loc><lastmod>2025-07-01</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/terms-conditions</loc><lastmod>2025-07-01</lastmod></url>
 
   <!-- Services -->
-  <url><loc>https://www.prioritytaxes.us/services/personal-taxes</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/corporate-taxes</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/tax-id-itin</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/accounting</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/immigration-forms</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/divorces</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/marriages</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/notary-public</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/cnv-consular-processes</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/business-registration</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/certified-translations</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/insurance</loc></url>
-  <url><loc>https://www.prioritytaxes.us/services/money-transfers</loc></url>
+  <url><loc>https://www.prioritytaxes.us/services/personal-taxes</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/corporate-taxes</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/tax-id-itin</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/accounting-services</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/immigration-forms</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/divorces</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/marriages</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/notary-public</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/cnv-consular-processes</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/business-registration</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/certified-translations</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/insurance-services</loc><lastmod>2025-07-02</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/services/money-transfers</loc><lastmod>2025-07-02</lastmod></url>
 
-  <!-- News & Insights (categories) -->
-  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/business-entrepreneurship</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/immigration-society</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy</loc></url>
+  <!-- Blog Categories -->
+  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment</loc><lastmod>2025-07-03</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/business-entrepreneurship</loc><lastmod>2025-07-03</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/immigration-society</loc><lastmod>2025-07-03</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy</loc><lastmod>2025-07-03</lastmod></url>
 
-  <!-- Articles (20 examples) -->
-  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment/itin-renewal-2025</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment/maximize-refunds</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment/self-employed-taxes</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment/business-deductions</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment/tax-season-prep</loc></url>
+  <!-- Articles (20 with staggered dates) -->
+  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment/itin-renewal-2025</loc><lastmod>2025-07-05</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment/maximize-refunds</loc><lastmod>2025-07-07</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment/self-employed-taxes</loc><lastmod>2025-07-09</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment/business-deductions</loc><lastmod>2025-07-12</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/taxes-accounting-investment/tax-season-prep</loc><lastmod>2025-07-15</lastmod></url>
 
-  <url><loc>https://www.prioritytaxes.us/news-insights/business-entrepreneurship/start-business-usa</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/business-entrepreneurship/llc-vs-corp</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/business-entrepreneurship/foreigners-taxid</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/business-entrepreneurship/accounting-basics</loc></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/business-entrepreneurship/start-business-usa</loc><lastmod>2025-08-01</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/business-entrepreneurship/llc-vs-corp</loc><lastmod>2025-08-04</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/business-entrepreneurship/foreigners-taxid</loc><lastmod>2025-08-07</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/business-entrepreneurship/accounting-basics</loc><lastmod>2025-08-10</lastmod></url>
 
-  <url><loc>https://www.prioritytaxes.us/news-insights/immigration-society/immigration-policy-update</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/immigration-society/visa-overstay</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/immigration-society/family-immigration</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/immigration-society/consular-processes</loc></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/immigration-society/immigration-policy-update</loc><lastmod>2025-08-14</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/immigration-society/visa-overstay</loc><lastmod>2025-08-17</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/immigration-society/family-immigration</loc><lastmod>2025-08-20</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/immigration-society/consular-processes</loc><lastmod>2025-08-24</lastmod></url>
 
-  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy/divorce-process-usa</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy/marriage-procedures</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy/notary-public-uses</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy/certified-translations</loc></url>
-  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy/irs-uscis-notice</loc></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy/divorce-process-usa</loc><lastmod>2025-09-01</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy/marriage-procedures</loc><lastmod>2025-09-05</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy/notary-public-uses</loc><lastmod>2025-09-10</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy/certified-translations</loc><lastmod>2025-09-15</lastmod></url>
+  <url><loc>https://www.prioritytaxes.us/news-insights/legal-procedures-policy/irs-uscis-notice</loc><lastmod>2025-09-20</lastmod></url>
 
 </urlset>
