@@ -1,0 +1,9 @@
+# robots.txt for Priority Taxes & Business Solutions
+# This file tells search engines how to crawl the site
+# and where to find the sitemap.
+
+User-agent: *
+Disallow: /search
+Allow: /
+
+Sitemap: https://prioritytaxes.github.io/prioritytaxes-sitemap/sitemap.xml
